@@ -1,0 +1,8 @@
+{
+  "name": "Remix Jejak Nusantara: Petualangan Menembus Waktu",
+  "description": "Game petualangan edukasi sejarah Indonesia interaktif menembus 6 era sejarah dengan eksplorasi, interaksi NPC, artefak, jurnal, dan cutscene sinematik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
